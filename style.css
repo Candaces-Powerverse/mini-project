@@ -181,6 +181,8 @@ button {
 
 About
 Social
+Contact
+Footer
 
 */
 
@@ -361,7 +363,8 @@ Smaller Screens
     width: 100%;
   }
 
-  input, textarea {
-    width: 300px;
+  input,
+  textarea {
+    width: 200px;
   }
 }
